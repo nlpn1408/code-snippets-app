@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+﻿# SnippetSphere
 
-## Getting Started
+SnippetSphere is a bilingual (English/Vietnamese) code-sharing platform for developers. Share reusable snippets, tag them by language/topic, and get quick time–complexity estimates before publishing.
 
-First, run the development server:
+## ✨ Features
+- CRUD flows for public and private code snippets with automatic slug generation
+- Tagging by language & topic, trending and recent listing, user profile pages
+- Heuristic complexity analysis with explanation + detected signals
+- Email/password authentication backed by PostgreSQL sessions
+- Responsive UI built with TailwindCSS + shadcn/ui (Violet theme)
+- Internationalization via next-intl with locale-aware routing (en/vi)
 
+## 🧰 Tech Stack
+- [Next.js 15 (App Router + Turbopack)](https://nextjs.org)
+- [React 19](https://react.dev) + TypeScript
+- [Prisma](https://www.prisma.io) ORM with PostgreSQL
+- [TailwindCSS 3.4](https://tailwindcss.com) + [shadcn/ui](https://ui.shadcn.com)
+- [next-intl](https://next-intl.dev) for localization
+- [React Hook Form](https://react-hook-form.com) + [Zod](https://zod.dev) for validation
+- [react-syntax-highlighter](https://github.com/react-syntax-highlighter/react-syntax-highlighter) for prism-based code previews
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18 or later
+- A PostgreSQL instance (local Docker container or remote database)
+
+### 1. Install dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure environment
+Copy the example file and set `DATABASE_URL` (plus any optional URLs such as `NEXT_PUBLIC_APP_URL`).
+```bash
+cp .env.example .env
+# then edit .env with your connection string
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Set up the database
+Generate the Prisma client, run initial migrations, and seed sample data (optional but recommended to preview the UI).
+```bash
+npm run prisma:generate
+npm run prisma:migrate -- --name init
+npm run prisma:seed
+```
+> The seed populates languages, topics, demo users, and a few featured snippets.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Start the dev server
+```bash
+npm run dev
+```
+Visit `http://localhost:3000` – language switcher is in the header.
 
-## Learn More
+### 5. Build for production (optional)
+```bash
+npm run build
+npm run start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 📁 Project Structure
+```
+src/
+├─ app/                # App Router pages & layouts (localized under [locale])
+├─ components/         # UI + domain components (shadcn primitives in components/ui)
+├─ data/               # Prisma-backed data access helpers & domain types
+├─ i18n/               # next-intl config + message bundles
+├─ lib/                # Utilities (prisma client, slug/complexity helpers, etc.)
+└─ styles/             # Global Tailwind styles (see src/app/globals.css)
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧩 UI/Theme Notes
+- Tailwind config lives in `tailwind.config.ts`; Violet is the base theme.
+- shadcn/ui components can be added via `npx shadcn@latest add <component>` (aliases are configured in `components.json`).
+- The main layout uses Geist fonts with CSS variables exposed for Tailwind.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Localization
+- Supported locales: `en`, `vi`
+- Locale switcher updates the URL segment and persists across routes.
+- Translation files: `src/i18n/messages/en.json` & `vi.json`
 
-## Deploy on Vercel
+## 🔧 Useful Scripts
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start dev server (Turbopack) |
+| `npm run build` | Production build |
+| `npm run start` | Run the production server |
+| `npm run prisma:generate` | Regenerate Prisma client |
+| `npm run prisma:migrate` | Apply migrations (prompts for name) |
+| `npm run prisma:seed` | Seed the database |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🗺️ Future Ideas
+- Full-text search across snippets
+- OAuth providers or magic-link auth
+- Collaborative reviews & comments
+- Exportable snippet collections for teams
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Happy hacking! 🎉

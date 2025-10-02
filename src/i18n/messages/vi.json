@@ -1,0 +1,197 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "snippets": "Đoạn mã",
+    "tags": "Thẻ"
+  },
+  "auth": {
+    "signIn": "Đăng nhập",
+    "cta": "Tạo tài khoản",
+    "mobileCta": "Đăng nhập",
+    "signOut": "Đăng xuất",
+    "signOutError": "Không thể đăng xuất. Vui lòng thử lại."
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "en": "Tiếng Anh",
+    "vi": "Tiếng Việt"
+  },
+  "footer": {
+    "tagline": "Được tạo cho những lập trình viên học hỏi cùng nhau.",
+    "about": "Giới thiệu",
+    "snippets": "Đoạn mã",
+    "tags": "Thẻ"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Chia sẻ. Học hỏi. Cải tiến.",
+      "title": "Đăng tải đoạn mã hay nhanh hơn.",
+      "description": "Công khai các snippet tái sử dụng, theo dõi độ phức tạp và xây dựng cẩm nang kỹ thuật của bạn.",
+      "primaryAction": "Tạo đoạn mã",
+      "secondaryAction": "Khám phá đoạn mã"
+    },
+    "metrics": {
+      "snippets": "Đoạn mã đã xuất bản",
+      "languages": "Ngôn ngữ được hỗ trợ",
+      "creators": "Tác giả đang hoạt động"
+    },
+    "side": {
+      "highlightTitle": "Vì sao chọn SnippetSphere?",
+      "highlightSubtitle": "Không gian tập trung cho đoạn mã thực tế.",
+      "calloutOne": "Ước lượng độ phức tạp cho mọi đoạn mã.",
+      "calloutTwo": "Gắn thẻ theo ngôn ngữ và chủ đề để tìm kiếm nhanh.",
+      "calloutThree": "Trang cá nhân giúp kể câu chuyện kỹ thuật của bạn.",
+      "cta": "Khám phá thẻ nổi bật"
+    },
+    "featured": {
+      "title": "Đoạn mã nổi bật",
+      "subtitle": "Tuyển chọn từ cộng đồng tuần này.",
+      "cta": "Xem tất cả",
+      "empty": "Chưa có đoạn mã nổi bật. Hãy chia sẻ đoạn mã đầu tiên của bạn!",
+      "cardCta": "Xem đoạn mã"
+    },
+    "trending": {
+      "title": "Thẻ đang thịnh hành",
+      "subtitle": "Chủ đề và ngôn ngữ được quan tâm hiện tại.",
+      "viewAll": "Xem tất cả thẻ",
+      "empty": "Chưa có thẻ nào nổi bật."
+    },
+    "recent": {
+      "title": "Mới nhất",
+      "subtitle": "Những đoạn mã vừa được chia sẻ.",
+      "empty": "Chưa có đoạn mã mới."
+    }
+  },
+  "snippets": {
+    "title": "Khám phá đoạn mã",
+    "description": "Lọc theo ngôn ngữ, thẻ hoặc tìm kiếm để tìm giải pháp phù hợp.",
+    "filters": {
+      "searchLabel": "Tìm kiếm",
+      "searchPlaceholder": "Tìm theo tiêu đề, mô tả hoặc mã...",
+      "languageLabel": "Ngôn ngữ",
+      "languageAll": "Tất cả",
+      "tagLabel": "Thẻ",
+      "tagAll": "Tất cả",
+      "apply": "Áp dụng",
+      "reset": "Đặt lại"
+    },
+    "empty": "Không có đoạn mã nào khớp với bộ lọc.",
+    "card": {
+      "cta": "Mở đoạn mã"
+    },
+    "create": "Đoạn mã mới"
+  },
+  "snippet": {
+    "lastAnalyzed": "Phân tích lần cuối {date}",
+    "authoredBy": "Tác giả {name}",
+    "actions": {
+      "edit": "Chỉnh sửa",
+      "copyLink": "Sao chép liên kết",
+      "copied": "Đã sao chép!",
+      "delete": "Xóa",
+      "deleting": "Đang xóa...",
+      "deleteConfirm": "Bạn có chắc muốn xóa đoạn mã này? Thao tác không thể hoàn tác.",
+      "deleteError": "Không thể xóa đoạn mã"
+    },
+    "sections": {
+      "code": "Mã nguồn",
+      "explanation": {
+        "title": "Giải thích độ phức tạp"
+      },
+      "signals": {
+        "title": "Tín hiệu phát hiện"
+      },
+      "related": "Đoạn mã liên quan"
+    }
+  },
+  "snippetForm": {
+    "create": {
+      "title": "Xuất bản đoạn mã mới",
+      "subtitle": "Mô tả vấn đề, thêm bối cảnh và chia sẻ với cộng đồng.",
+      "submit": "Xuất bản",
+      "pending": "Đang xuất bản..."
+    },
+    "edit": {
+      "title": "Cập nhật đoạn mã",
+      "subtitle": "Cập nhật {title} sẽ chạy lại bộ phân tích độ phức tạp.",
+      "submit": "Lưu thay đổi",
+      "pending": "Đang lưu..."
+    },
+    "fields": {
+      "title": "Tiêu đề",
+      "description": "Mô tả",
+      "language": "Ngôn ngữ",
+      "topics": "Chủ đề",
+      "topicsHint": "Phân tách bằng dấu phẩy.",
+      "visibility": "Công khai đoạn mã",
+      "code": "Mã nguồn"
+    }
+  },
+  "tags": {
+    "title": "Khám phá thẻ",
+    "subtitle": "Sắp xếp đoạn mã theo ngôn ngữ và chủ đề.",
+    "languages": {
+      "title": "Ngôn ngữ",
+      "subtitle": "Các đoạn mã theo runtime hoặc framework.",
+      "empty": "Chưa có thẻ ngôn ngữ."
+    },
+    "topics": {
+      "title": "Chủ đề",
+      "subtitle": "Khái niệm, mẫu thiết kế và loại thuật toán.",
+      "empty": "Chưa có thẻ chủ đề."
+    },
+    "usage": "{count, plural, one {# đoạn mã} other {# đoạn mã}}",
+    "detailEmpty": "Chưa có đoạn mã nào gắn thẻ này.",
+    "cardCta": "Xem đoạn mã"
+  },
+  "profile": {
+    "stats": {
+      "snippets": "Đoạn mã"
+    },
+    "snippets": {
+      "title": "Đoạn mã đã chia sẻ",
+      "empty": "Người dùng này chưa đăng đoạn mã nào.",
+      "cta": "Xem đoạn mã"
+    }
+  },
+  "about": {
+    "title": "Về SnippetSphere",
+    "intro": "SnippetSphere là không gian chia sẻ ví dụ mã thực tế với bối cảnh hữu ích và ước lượng độ phức tạp nhẹ nhàng.",
+    "mission": {
+      "title": "Sứ mệnh",
+      "body": "Trao quyền cho lập trình viên trao đổi giải pháp thực tế, học nhanh hơn và hiểu rõ ưu nhược điểm của mỗi cách triển khai."
+    },
+    "roadmap": {
+      "title": "Kế hoạch sắp tới",
+      "item1": "Review cộng tác với nhận xét trực tiếp trong mã.",
+      "item2": "Heuristic độ phức tạp sâu hơn theo từng ngôn ngữ.",
+      "item3": "Bộ sưu tập đoạn mã có thể xuất cho đội nhóm."
+    }
+  },
+  "authForm": {
+    "signIn": {
+      "title": "Chào mừng trở lại",
+      "subtitle": "Đăng nhập để chia sẻ đoạn mã tiếp theo.",
+      "emailLabel": "Email",
+      "passwordLabel": "Mật khẩu",
+      "submit": "Đăng nhập",
+      "pending": "Đang đăng nhập...",
+      "switch": "Chưa có tài khoản?",
+      "switchLink": "Tạo ngay",
+      "error": "Vui lòng kiểm tra thông tin đăng nhập rồi thử lại."
+    },
+    "signUp": {
+      "title": "Tạo tài khoản",
+      "subtitle": "Đăng ký và bắt đầu chia sẻ đoạn mã.",
+      "nameLabel": "Họ và tên",
+      "usernameLabel": "Tên người dùng",
+      "emailLabel": "Email",
+      "passwordLabel": "Mật khẩu",
+      "submit": "Tạo tài khoản",
+      "pending": "Đang tạo...",
+      "switch": "Đã có tài khoản?",
+      "switchLink": "Đăng nhập",
+      "error": "Không thể tạo tài khoản."
+    }
+  }
+}

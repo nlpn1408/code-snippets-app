@@ -1,26 +1,98 @@
-@import "tailwindcss";
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: 0 0% 100%;
+    --foreground: 224 71% 4%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+    --primary: 263 73% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 224 71% 4%;
+    --muted: 210 48% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 263 73% 60%;
+    --accent-soft: 262 83% 85%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 263 73% 60%;
+    --radius: 0.75rem;
+    --radius-card: 1.125rem;
+    --radius-pill: 999px;
+    --surface: 210 40% 98%;
+    --surface-muted: 220 14% 94%;
+    --surface-contrast: 0 0% 100%;
+    --success: 147 65% 47%;
+    --danger: 0 84% 60%;
+    --shadow-elevated: 0 24px 80px -40px rgba(59, 37, 96, 0.35);
+  }
+
+  .dark {
+    --background: 226 47% 10%;
+    --foreground: 210 40% 98%;
+    --card: 226 47% 12%;
+    --card-foreground: 210 40% 98%;
+    --popover: 226 47% 12%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 263 82% 72%;
+    --primary-foreground: 224 71% 4%;
+    --secondary: 229 32% 19%;
+    --secondary-foreground: 210 40% 96%;
+    --muted: 229 32% 19%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 263 82% 72%;
+    --accent-soft: 265 85% 85%;
+    --accent-foreground: 224 71% 4%;
+    --destructive: 0 62% 48%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 226 44% 20%;
+    --input: 226 44% 20%;
+    --ring: 263 82% 72%;
+    --surface: 224 40% 12%;
+    --surface-muted: 227 32% 16%;
+    --surface-contrast: 229 24% 9%;
+    --success: 147 65% 47%;
+    --danger: 0 84% 60%;
+    color-scheme: dark;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground min-h-screen antialiased;
+    font-feature-settings: "cv02" on, "cv03" on, "cv04" on, "cv11" on;
+  }
+
+  a {
+    @apply text-foreground no-underline;
+  }
+
+  a:hover {
+    @apply underline;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 3px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  .card {
+    @apply rounded-xl border bg-card text-card-foreground shadow-sm;
+  }
+}
+
+a {
+  text-decoration: none !important;
 }

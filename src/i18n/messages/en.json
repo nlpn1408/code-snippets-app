@@ -1,0 +1,197 @@
+{
+  "nav": {
+    "home": "Home",
+    "snippets": "Snippets",
+    "tags": "Tags"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "cta": "Create account",
+    "mobileCta": "Sign in",
+    "signOut": "Sign out",
+    "signOutError": "We could not sign you out. Try again."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "vi": "Vietnamese"
+  },
+  "footer": {
+    "tagline": "Built for developers who learn together.",
+    "about": "About",
+    "snippets": "Snippets",
+    "tags": "Tags"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Share. Learn. Iterate.",
+      "title": "Ship better code snippets faster.",
+      "description": "Publish reusable code, track complexity impact, and grow your engineering playbook.",
+      "primaryAction": "Create a snippet",
+      "secondaryAction": "Browse snippets"
+    },
+    "metrics": {
+      "snippets": "Published snippets",
+      "languages": "Languages represented",
+      "creators": "Active creators"
+    },
+    "side": {
+      "highlightTitle": "Why SnippetSphere?",
+      "highlightSubtitle": "A focused workspace for sharing real-world code.",
+      "calloutOne": "Time-complexity heuristics for every snippet.",
+      "calloutTwo": "Tag by language and topic for quick discovery.",
+      "calloutThree": "Profile pages highlight your engineering story.",
+      "cta": "Explore trending tags"
+    },
+    "featured": {
+      "title": "Featured snippets",
+      "subtitle": "Curated picks from the community this week.",
+      "cta": "View all",
+      "empty": "No highlighted snippets yet. Share your first snippet!",
+      "cardCta": "View snippet"
+    },
+    "trending": {
+      "title": "Trending tags",
+      "subtitle": "Popular topics and languages right now.",
+      "viewAll": "View all tags",
+      "empty": "No tags have traction yet."
+    },
+    "recent": {
+      "title": "Recently added",
+      "subtitle": "Fresh snippets from the community.",
+      "empty": "No recent snippets yet."
+    }
+  },
+  "snippets": {
+    "title": "Browse snippets",
+    "description": "Filter by language, tag, or search to discover useful patterns.",
+    "filters": {
+      "searchLabel": "Search",
+      "searchPlaceholder": "Search by title, description, or code...",
+      "languageLabel": "Language",
+      "languageAll": "All languages",
+      "tagLabel": "Tag",
+      "tagAll": "All tags",
+      "apply": "Apply",
+      "reset": "Reset"
+    },
+    "empty": "No snippets match your filters yet.",
+    "card": {
+      "cta": "Open snippet"
+    },
+    "create": "New snippet"
+  },
+  "snippet": {
+    "lastAnalyzed": "Last analyzed {date}",
+    "authoredBy": "Authored by {name}",
+    "actions": {
+      "edit": "Edit",
+      "copyLink": "Copy link",
+      "copied": "Link copied!",
+      "delete": "Delete",
+      "deleting": "Deleting...",
+      "deleteConfirm": "Delete this snippet? This action cannot be undone.",
+      "deleteError": "Unable to delete snippet"
+    },
+    "sections": {
+      "code": "Code",
+      "explanation": {
+        "title": "Complexity explanation"
+      },
+      "signals": {
+        "title": "Signals detected"
+      },
+      "related": "Related snippets"
+    }
+  },
+  "snippetForm": {
+    "create": {
+      "title": "Publish a new snippet",
+      "subtitle": "Document the problem, add context, and share with the community.",
+      "submit": "Publish snippet",
+      "pending": "Publishing..."
+    },
+    "edit": {
+      "title": "Update snippet",
+      "subtitle": "Updating {title} will re-run the complexity analyzer.",
+      "submit": "Save changes",
+      "pending": "Saving..."
+    },
+    "fields": {
+      "title": "Title",
+      "description": "Description",
+      "language": "Language",
+      "topics": "Topics",
+      "topicsHint": "Separate topics with commas.",
+      "visibility": "Make snippet public",
+      "code": "Code"
+    }
+  },
+  "tags": {
+    "title": "Explore tags",
+    "subtitle": "Organize snippets by programming languages and topics.",
+    "languages": {
+      "title": "Languages",
+      "subtitle": "Snippets grouped by runtime or framework.",
+      "empty": "No language tags yet."
+    },
+    "topics": {
+      "title": "Topics",
+      "subtitle": "Concepts, patterns, and algorithm types.",
+      "empty": "No topic tags yet."
+    },
+    "usage": "{count, plural, one {# snippet} other {# snippets}}",
+    "detailEmpty": "No snippets have been tagged yet.",
+    "cardCta": "Open snippet"
+  },
+  "profile": {
+    "stats": {
+      "snippets": "Snippets"
+    },
+    "snippets": {
+      "title": "Shared snippets",
+      "empty": "This creator has not published snippets yet.",
+      "cta": "View snippet"
+    }
+  },
+  "about": {
+    "title": "About SnippetSphere",
+    "intro": "SnippetSphere is a playground for sharing real-world code examples with helpful context and lightweight complexity insights.",
+    "mission": {
+      "title": "Our mission",
+      "body": "Empower developers to exchange practical solutions, learn faster from peers, and understand trade-offs behind every implementation."
+    },
+    "roadmap": {
+      "title": "What is next",
+      "item1": "Collaborative reviews with inline comments.",
+      "item2": "Deeper language-specific complexity heuristics.",
+      "item3": "Exportable snippet collections for teams."
+    }
+  },
+  "authForm": {
+    "signIn": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to share your next snippet.",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Sign in",
+      "pending": "Signing in...",
+      "switch": "Need an account?",
+      "switchLink": "Create one",
+      "error": "Please check your credentials and try again."
+    },
+    "signUp": {
+      "title": "Create your account",
+      "subtitle": "Claim your space and start sharing code.",
+      "nameLabel": "Full name",
+      "usernameLabel": "Username",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Create account",
+      "pending": "Creating...",
+      "switch": "Already have an account?",
+      "switchLink": "Sign in",
+      "error": "We could not create your account."
+    }
+  }
+}
